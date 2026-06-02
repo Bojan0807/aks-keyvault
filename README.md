@@ -60,8 +60,7 @@ Interactive visual guide available via GitHub Pages.
 ##  Author
 
 Bojan Djokic
-Azure Solutions Architect / DevOps Engineer
-
+Founder AetherOps Principal Cloud Architect | Azure | Zero Trust | DevSecOps | Securing Enterprise Cloud at Scale
 ---
 
 ##  Use Case
